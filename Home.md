@@ -3,7 +3,7 @@ Welcome to the SEE2 wiki!
 
    SLing Part2  consists of  only  frameworks. 
 
-THE LIST OF Latest Frameoworks with Merits
+THE LIST OF Latest Frameworks with Merits
 =============================================
 
 1) JAUF -> Userfriendly and GUI Design
