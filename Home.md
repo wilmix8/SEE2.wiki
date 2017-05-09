@@ -4,7 +4,7 @@ Welcome to the SEE2 wiki!
 ==========
 
 
-SLINGPART2(SEE2)    is a  powerful big  sky  P.L invented    in  WEB  by  wilmix jemin  j at  year  2016.
+SLINGPART2(SEE2)    is a  powerful big  sky  P.L invented    in  JWEB(JDOLLAR)  by  wilmix jemin  j at  year  2016.
 
 SLING is  Used  with  WEB  invented by wilmix jemin j at year 2015.
 
@@ -73,9 +73,9 @@ It itself act like a framework
 
 20) JSLASH => it is an one minute Automation WEB Advanced P.L.
 
-21) SAP =>interaction with sap P.L
+21) SAP(STANDARD REMOTE APPLICATION) =>interaction with  BSTAR  of  SLINGPart1
 
-22) PHY=> Interaction with phython P.L.
+22) ECOM=> Interaction with  ECOMMERCE  of  SLINGPart1
 
 23) SAUCER  =>  SLING  WEBDESIGN
 
